@@ -1,0 +1,11 @@
+{
+  "name": "carta-de-autorizacion",
+  "private": true,
+  "description": "Carta de Autorización de auditoría de seguridad — Equipo 1, Seminario de Ciberseguridad UTI",
+  "scripts": {
+    "carta": "node scripts/generar_carta.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
