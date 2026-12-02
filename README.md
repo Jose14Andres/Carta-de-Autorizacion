@@ -15,16 +15,53 @@ Este repositorio contiene el entregable del **Equipo 1** para el taller práctic
 
 ```
 .
+├── index.html                              # presentación web animada (la que publica Vercel)
+├── assets/
+│   ├── estilos.css
+│   ├── presentacion.js                     # navegación y animaciones de cada diapositiva
+│   └── vendor/gsap.min.js                  # GSAP 3.13, incluido en el repo
 ├── carta/
 │   ├── Carta_Autorizacion_Equipo1.pdf      # carta lista para entregar
 │   └── Carta_Autorizacion_Equipo1.docx     # versión editable en Word
 ├── presentacion/
-│   ├── Presentacion_Carta_Autorizacion_Equipo1.pdf   # 10 diapositivas en 16:9
+│   ├── Presentacion_Carta_Autorizacion_Equipo1.pdf   # 10 diapositivas en 16:9, versión fija
 │   └── fuente/                             # deck.json, deck.css y una HTML por diapositiva
 ├── scripts/
 │   ├── generar_carta.js                    # regenera el .docx de la carta
-│   └── exportar_presentacion.py            # regenera el PDF de la presentación
-└── package.json
+│   ├── exportar_presentacion.py            # regenera el PDF de la presentación
+│   └── package.json
+├── vercel.json
+└── .vercelignore
+```
+
+## Presentación web
+
+`index.html` es la presentación completa, con una animación en cada diapositiva que refuerza su punto:
+
+| Diapositiva | Animación |
+|---|---|
+| Portada | El título entra letra por letra, la carta se escribe línea a línea y recibe el sello de autorizado |
+| Punto de partida | La frase aparece palabra por palabra y se subraya «artículo 234 del COIP» |
+| El caso | Las tarjetas suben, los pedidos cuentan de 0 a 1.200 y el detonante parpadea en óxido |
+| Las partes | Las tarjetas llegan desde los lados y una flecha une a quien autoriza con quien ejecuta |
+| Alcance | Las filas de activos entran en cascada y lo que queda fuera de alcance se tacha |
+| Periodo | El calendario del 3 al 11 de diciembre gira día por día y deja el fin de semana sin pruebas |
+| Límites | Cada prohibición entra con una ✕ que se dibuja |
+| Datos y evidencia | El ejemplo de hash SHA-256 se descifra y el anillo de 30 minutos se completa |
+| Fundamento legal | Cada norma se despliega y se resalta el art. 234 del COIP |
+| Cierre | Las líneas de firma se trazan una por una |
+
+**Controles:** flechas, espacio, Re Pág y Av Pág para avanzar o retroceder; Inicio y Fin; clic en la diapositiva (tercio izquierdo retrocede); deslizar en el teléfono. **F** activa la pantalla completa y **N** muestra las notas del expositor. Se puede abrir una diapositiva concreta con `#número`, por ejemplo `/#6`. El menú **Descargas** enlaza la carta en PDF y Word y la presentación en PDF. Si el sistema tiene activado «reducir movimiento», las diapositivas se muestran sin animación.
+
+### Despliegue en Vercel
+
+Es un sitio estático: no tiene paso de compilación ni dependencias. Vercel publica la rama `main` y sirve `index.html` desde la raíz. `vercel.json` fija el proyecto como «Other» (sin framework) y `.vercelignore` deja fuera los scripts y las fuentes de la presentación.
+
+Para probarlo en local basta con un servidor estático:
+
+```bash
+python -m http.server 8000
+# abrir http://localhost:8000
 ```
 
 ## El caso
@@ -57,6 +94,7 @@ NovaAndes Distribuciones S.A. es una pyme de Quito que distribuye y vende en lí
 **Carta (.docx).** Requiere Node.js.
 
 ```bash
+cd scripts
 npm install
 npm run carta
 ```

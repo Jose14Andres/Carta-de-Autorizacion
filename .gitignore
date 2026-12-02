@@ -1,2 +1,4 @@
 node_modules/
+scripts/node_modules/
 presentacion/_exportar.html
+.vercel

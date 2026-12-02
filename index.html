@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta de Autorización — Equipo 1 · NovaAndes</title>
+<meta name="description" content="Presentación de la Carta de Autorización para la auditoría de seguridad de NovaAndes Distribuciones S.A. Equipo 1, Seminario de Ciberseguridad UTI. Caso simulado con fines académicos.">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213D'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23E8B04B' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+<a class="skip" href="#controles">Ir a los controles</a>
+
+<div class="progress" aria-hidden="true"><span id="barra"></span></div>
+
+<main class="viewport" id="viewport">
+<div class="stage" id="stage">
+
+<!-- 1 · Portada -->
+<section class="slide dark cover" data-id="cover" aria-roledescription="diapositiva">
+  <div class="cover-text">
+    <p class="eyebrow">Seminario de Ciberseguridad · UTI · Módulo 1</p>
+    <h1 data-split="chars">Carta de Autorización</h1>
+    <p class="lead" data-split="words">Auditoría de seguridad informática de NovaAndes Distribuciones S.A.</p>
+    <div class="authors">
+      <p><b>Equipo 1:</b> Ramon Alejandro Manzaba · José Andrés Ureta Granda</p>
+      <p>Quito, 2 de diciembre de 2026 · Caso simulado con fines académicos</p>
+    </div>
+  </div>
+  <svg class="doc" viewBox="0 0 520 680" role="img" aria-label="Ilustración de la carta firmada con un sello de autorizado">
+    <g class="doc-page">
+      <rect x="0" y="0" width="520" height="680" rx="8" fill="#F6F5F0"/>
+      <rect class="doc-line" x="48" y="56" width="220" height="18" rx="3" fill="#14213D"/>
+      <rect class="doc-line" x="48" y="86" width="330" height="8" rx="3" fill="#A6B0C2"/>
+      <rect class="doc-line" x="48" y="110" width="424" height="3" fill="#14213D"/>
+      <rect class="doc-line" x="300" y="146" width="172" height="10" rx="3" fill="#A6B0C2"/>
+      <rect class="doc-line" x="48" y="190" width="300" height="12" rx="3" fill="#14213D"/>
+      <rect class="doc-line" x="48" y="226" width="424" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="248" width="410" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="270" width="424" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="292" width="260" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="330" width="180" height="11" rx="3" fill="#A3541A"/>
+      <rect class="doc-line" x="48" y="356" width="424" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="378" width="390" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="400" width="300" height="9" rx="3" fill="#C9CED8"/>
+      <rect class="doc-line" x="48" y="560" width="170" height="2" fill="#14213D"/>
+      <rect class="doc-line" x="302" y="560" width="170" height="2" fill="#14213D"/>
+      <rect class="doc-line" x="64" y="574" width="138" height="8" rx="3" fill="#A6B0C2"/>
+      <rect class="doc-line" x="318" y="574" width="138" height="8" rx="3" fill="#A6B0C2"/>
+    </g>
+    <g transform="translate(372 470) rotate(-14)">
+      <g class="stamp">
+        <circle r="96" fill="#F6F5F0" fill-opacity="0.82" stroke="#A3541A" stroke-width="7"/>
+        <circle r="80" fill="none" stroke="#A3541A" stroke-width="2"/>
+        <text y="9" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="1" fill="#A3541A">AUTORIZADO</text>
+        <text y="-34" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="600" font-size="15" letter-spacing="3" fill="#A3541A">EQUIPO 1</text>
+        <text y="48" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="600" font-size="15" letter-spacing="3" fill="#A3541A">2 DIC 2026</text>
+      </g>
+    </g>
+  </svg>
+  <aside>Sugerido: José Andrés presenta las diapositivas 1 a 5 y Alejandro de la 6 a la 10. Abrir aclarando que NovaAndes es un caso simulado: la empresa, las personas y los datos son ficticios. La carta es el primer documento del pack legal del Módulo 1, junto con las RoE y el NDA.</aside>
+</section>
+
+<!-- 2 · Por qué -->
+<section class="slide accent" data-id="porque" aria-roledescription="diapositiva">
+  <p class="eyebrow">Punto de partida</p>
+  <p class="statement" data-split="words">Sin autorización expresa, una prueba de penetración es un acceso no consentido, una conducta que el <span class="mark">artículo 234 del COIP</span> tipifica como delito.</p>
+  <p class="txt big" data-split="words">La carta es lo que separa al auditor del atacante. Por eso cada límite que contiene es deliberado.</p>
+  <aside>Idea central: la técnica de un auditor y la de un atacante pueden ser idénticas. Lo que cambia es el consentimiento del titular de los sistemas, y ese consentimiento tiene que ser expreso, por escrito y con límites claros.</aside>
+</section>
+
+<!-- 3 · El caso -->
+<section class="slide content" data-id="caso" aria-roledescription="diapositiva">
+  <p class="eyebrow">01 · El caso</p>
+  <h2 data-split="words">NovaAndes vende en línea y guarda datos personales de sus clientes</h2>
+  <div class="cards">
+    <div class="card"><p class="tag">Lanzamiento</p><p class="num">Oct 2026</p><p class="txt">Abre su tienda en línea y una API que conecta pedidos con inventario.</p></div>
+    <div class="card"><p class="tag">Volumen</p><p class="num count" data-final="1.200">1.200</p><p class="txt">Pedidos al mes, con nombres, cédulas, direcciones, teléfonos y correos de clientes.</p></div>
+    <div class="card alert"><p class="tag">Detonante</p><p class="num">Nov 2026</p><p class="txt">TI registra intentos repetidos de inicio de sesión fallidos contra el panel administrativo.</p></div>
+  </div>
+  <p class="txt note">Como responsable del tratamiento según la LOPDP, la Gerencia decide contratar una evaluación independiente de seguridad.</p>
+  <p class="foot">Caso simulado: empresa, personas y datos ficticios.</p>
+  <aside>NovaAndes Distribuciones S.A. es una pyme de Quito que distribuye y vende en línea productos de consumo masivo. El motivo de la auditoría es concreto: los intentos de acceso al panel administrativo. Eso justifica que el alcance se centre en la tienda, la API y el perímetro.</aside>
+</section>
+
+<!-- 4 · Las partes -->
+<section class="slide content" data-id="partes" aria-roledescription="diapositiva">
+  <p class="eyebrow">02 · Las partes</p>
+  <h2 data-split="words">Quién autoriza y quién ejecuta</h2>
+  <div class="parties">
+    <div class="card from-left"><p class="tag">Autoriza</p><p class="strong">Ing. María Fernanda Salazar Cevallos</p><p class="txt">Gerente General y Representante Legal de NovaAndes Distribuciones S.A.</p><p class="strong gap">Ing. Diego Armando Paredes Vela</p><p class="txt">Jefe de TI y contacto técnico durante las pruebas.</p></div>
+    <svg class="link" viewBox="0 0 140 60" aria-hidden="true"><path class="draw" d="M6 30 H124" fill="none" stroke="#A3541A" stroke-width="5" stroke-linecap="round"/><path class="draw tip" d="M104 12 L126 30 L104 48" fill="none" stroke="#A3541A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card from-right"><p class="tag">Ejecuta</p><p class="strong">Equipo Auditor 1</p><p class="txt">Ramon Alejandro Manzaba</p><p class="txt">José Andrés Ureta Granda</p><p class="txt gap">Auditores de seguridad informática, firmantes de la carta junto con la empresa.</p></div>
+  </div>
+  <p class="txt note">Firma quien tiene la representación legal: solo el titular de los sistemas puede consentir que se acceda a ellos.</p>
+  <p class="foot">Equipo 1 · Carta de Autorización NovaAndes</p>
+  <aside>Por qué firma la gerente y no solo el jefe de TI: el consentimiento tiene que venir de quien representa legalmente a la empresa. El jefe de TI firma además porque es quien coordina técnicamente y recibe los avisos de emergencia.</aside>
+</section>
+
+<!-- 5 · Alcance -->
+<section class="slide content" data-id="alcance" aria-roledescription="diapositiva">
+  <p class="eyebrow">03 · Alcance</p>
+  <h2 data-split="words">Cuatro activos autorizados y nada más</h2>
+  <table class="tbl">
+    <thead><tr><th>Activo</th><th>Identificador</th><th>Tipo de prueba</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Tienda en línea</td><td>https://tienda.novaandes.test</td><td>Caja gris, con 2 cuentas de prueba</td></tr>
+      <tr><td class="k">API REST de pedidos e inventario</td><td>https://api.novaandes.test/v1</td><td>Caja gris, con token de prueba</td></tr>
+      <tr><td class="k">Perímetro de red</td><td>192.0.2.0/28 (16 direcciones)</td><td>Caja negra, desde el exterior</td></tr>
+      <tr><td class="k">Entorno de pruebas (staging)</td><td>https://staging.novaandes.test</td><td>Caja gris, con explotación controlada</td></tr>
+    </tbody>
+  </table>
+  <p class="txt out-label"><b>Fuera de alcance</b>: no se interviene</p>
+  <ul class="chips">
+    <li>ERP y sistema contable<span class="strike"></span></li>
+    <li>Correo corporativo<span class="strike"></span></li>
+    <li>Pasarela de pagos<span class="strike"></span></li>
+    <li>Servicios de terceros<span class="strike"></span></li>
+    <li>Equipos personales<span class="strike"></span></li>
+  </ul>
+  <p class="foot">Dominios .test y rango 192.0.2.0/24: reservados para ejemplos, no corresponden a sistemas reales.</p>
+  <aside>Todo lo que no aparece en la tabla está fuera de alcance. Excluimos la pasarela de pagos y el hosting porque pertenecen a terceros: NovaAndes no puede autorizar pruebas sobre sistemas que no son suyos.</aside>
+</section>
+
+<!-- 6 · Periodo y metodología -->
+<section class="slide content" data-id="ventana" aria-roledescription="diapositiva">
+  <p class="eyebrow">04 · Periodo y metodología</p>
+  <h2 data-split="words">Cuándo y cómo se prueba</h2>
+  <ol class="calendar" aria-label="Del 3 al 11 de diciembre de 2026, solo de lunes a viernes">
+    <li class="on"><span>jue</span><b>3</b></li>
+    <li class="on"><span>vie</span><b>4</b></li>
+    <li class="off"><span>sáb</span><b>5</b><i>sin pruebas</i></li>
+    <li class="off"><span>dom</span><b>6</b><i>sin pruebas</i></li>
+    <li class="on"><span>lun</span><b>7</b></li>
+    <li class="on"><span>mar</span><b>8</b></li>
+    <li class="on"><span>mié</span><b>9</b></li>
+    <li class="on"><span>jue</span><b>10</b></li>
+    <li class="on"><span>vie</span><b>11</b></li>
+  </ol>
+  <div class="cards two">
+    <div class="card"><p class="tag">Horario</p><p class="strong">19:00 a 23:00 (UTC-5)</p><p class="txt">El Jefe de TI está disponible durante toda la ventana de pruebas.</p></div>
+    <div class="card"><p class="tag">Profundidad</p><p class="strong">Explotación solo en staging</p><p class="txt">En producción, solo reconocimiento y análisis de vulnerabilidades no destructivo.</p></div>
+  </div>
+  <div class="method">
+    <p><span class="rule"></span><b>PTES</b> como marco general de fases, de la interacción previa al reporte.</p>
+    <p><span class="rule"></span><b>OWASP WSTG</b> para la tienda en línea y la API.</p>
+    <p><span class="rule"></span><b>OSSTMM</b> para medir la seguridad del perímetro de red.</p>
+  </div>
+  <p class="foot">Equipo 1 · Carta de Autorización NovaAndes</p>
+  <aside>Separar staging de producción es la decisión de diseño más importante: nos deja demostrar el impacto real de una vulnerabilidad sin poner en riesgo las ventas ni los datos de clientes reales. La severidad de los hallazgos se calificará con CVSS v3.1.</aside>
+</section>
+
+<!-- 7 · Prohibido -->
+<section class="slide content" data-id="prohibido" aria-roledescription="diapositiva">
+  <p class="eyebrow">05 · Límites</p>
+  <h2 data-split="words">Lo que la carta prohíbe expresamente</h2>
+  <table class="tbl ban">
+    <thead><tr><th>Actividad prohibida</th><th>Por qué</th></tr></thead>
+    <tbody>
+      <tr><td class="k"><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path class="draw" d="M5 5 L19 19 M19 5 L5 19"/></svg>Denegación de servicio (DoS/DDoS) o pruebas de carga</td><td>Afectaría la disponibilidad de la tienda y las ventas.</td></tr>
+      <tr><td class="k"><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path class="draw" d="M5 5 L19 19 M19 5 L5 19"/></svg>Ingeniería social, phishing o contacto con empleados y clientes</td><td>Involucra a personas que no dieron su consentimiento.</td></tr>
+      <tr><td class="k"><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path class="draw" d="M5 5 L19 19 M19 5 L5 19"/></svg>Modificar, eliminar, cifrar o extraer datos reales de producción</td><td>Son datos personales protegidos por la LOPDP.</td></tr>
+      <tr><td class="k"><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path class="draw" d="M5 5 L19 19 M19 5 L5 19"/></svg>Puertas traseras, persistencia o pivoteo hacia sistemas fuera de alcance</td><td>Excede el consentimiento otorgado.</td></tr>
+      <tr><td class="k"><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path class="draw" d="M5 5 L19 19 M19 5 L5 19"/></svg>Divulgar credenciales, vulnerabilidades o información obtenida</td><td>Queda cubierto además por el NDA.</td></tr>
+    </tbody>
+  </table>
+  <p class="foot">Equipo 1 · Carta de Autorización NovaAndes</p>
+  <aside>Cada prohibición responde a un riesgo concreto. Si alguna de estas actividades se ejecutara, quedaría fuera de la autorización y la responsabilidad sería exclusivamente de quien la realice, como dice el numeral 9 de la carta.</aside>
+</section>
+
+<!-- 8 · Datos y evidencia -->
+<section class="slide content" data-id="evidencia" aria-roledescription="diapositiva">
+  <p class="eyebrow">06 · Datos y evidencia</p>
+  <h2 data-split="words">Cómo se manejan los datos, la evidencia y las emergencias</h2>
+  <div class="cards">
+    <div class="card"><p class="tag">Dato personal incidental</p><p class="txt">Si aparece un dato personal: detenerse, no copiarlo y avisar al Jefe de TI. El equipo actúa como encargado del tratamiento según la LOPDP.</p></div>
+    <div class="card"><p class="tag">Evidencia</p><p class="txt">Cada evidencia lleva su huella SHA-256 y un acta de cadena de custodia según el art. 456 del COIP. Al cierre, borrado seguro con acta.</p><p class="hash-label">Ejemplo de huella SHA-256</p><p class="hash" data-final="e3b0c442 98fc1c14 9afbf4c8 996fb924 …">e3b0c442 98fc1c14 9afbf4c8 996fb924 …</p></div>
+    <div class="card"><p class="tag">Emergencia</p><div class="clock"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="#DDD8CB" stroke-width="10"/><circle class="draw ring" cx="60" cy="60" r="50" fill="none" stroke="#A3541A" stroke-width="10" stroke-linecap="round" transform="rotate(-90 60 60)"/></svg><p><b>30</b> min</p></div><p class="txt">Ante una vulnerabilidad crítica, una caída del servicio o un compromiso real por terceros: se suspenden las pruebas y se avisa por teléfono en máximo 30 minutos.</p></div>
+  </div>
+  <p class="foot">Equipo 1 · Carta de Autorización NovaAndes</p>
+  <aside>Esta parte conecta la carta con el Módulo 2 del seminario: la evidencia solo vale si se conserva su integridad, y eso se demuestra con el hash SHA-256 y el acta de cadena de custodia. La huella mostrada es la del archivo vacío, solo como ejemplo del formato. Después del aviso telefónico de emergencia se envía una confirmación escrita.</aside>
+</section>
+
+<!-- 9 · Fundamento legal -->
+<section class="slide content" data-id="legal" aria-roledescription="diapositiva">
+  <p class="eyebrow">07 · Fundamento legal</p>
+  <h2 data-split="words">Qué norma atiende cada cláusula</h2>
+  <table class="tbl legal">
+    <thead><tr><th>Norma</th><th>Qué protege</th><th>Cómo lo atiende la carta</th></tr></thead>
+    <tbody>
+      <tr><td class="k">COIP, art. 229</td><td>Revelación ilegal de base de datos</td><td>Prohíbe extraer o divulgar datos</td></tr>
+      <tr><td class="k">COIP, art. 230</td><td>Interceptación ilegal de datos</td><td>Solo activos, fechas y horario autorizados</td></tr>
+      <tr><td class="k">COIP, art. 232</td><td>Integridad de sistemas informáticos</td><td>Sin DoS; explotación solo en staging</td></tr>
+      <tr class="key"><td class="k">COIP, art. 234</td><td>Acceso no consentido a un sistema</td><td>Consentimiento expreso de la representante legal</td></tr>
+      <tr><td class="k">Constitución, art. 66, num. 19 y 21</td><td>Datos personales e inviolabilidad de la correspondencia</td><td>Correo fuera de alcance y protocolo de dato incidental</td></tr>
+      <tr><td class="k">LOPDP</td><td>Deberes del responsable y del encargado</td><td>El equipo auditor actúa como encargado del tratamiento</td></tr>
+    </tbody>
+  </table>
+  <p class="foot">Equipo 1 · Carta de Autorización NovaAndes</p>
+  <aside>La carta no exime de la ley: delimita el consentimiento. Dentro del alcance, horario y condiciones fijados, las actividades no configuran estas conductas; cualquier acción que exceda lo autorizado queda bajo responsabilidad exclusiva de quien la ejecute.</aside>
+</section>
+
+<!-- 10 · Cierre -->
+<section class="slide dark" data-id="cierre" aria-roledescription="diapositiva">
+  <p class="eyebrow">08 · Vigencia y cierre</p>
+  <h2 class="light" data-split="words">Lo que no está escrito en la carta, no está autorizado.</h2>
+  <div class="closing">
+    <p>Rige solo del 3 al 11 de diciembre de 2026.</p>
+    <p>La Gerencia General puede revocarla por escrito en cualquier momento, con efecto inmediato.</p>
+    <p>Las RoE y el NDA la complementan; si hay contradicción, prevalece la regla más restrictiva.</p>
+  </div>
+  <div class="signers">
+    <div><span class="sig"></span><p><b>Ing. María Fernanda Salazar Cevallos</b>Representante Legal</p></div>
+    <div><span class="sig"></span><p><b>Ing. Diego Armando Paredes Vela</b>Jefe de TI</p></div>
+    <div><span class="sig"></span><p><b>Ramon Alejandro Manzaba</b>Equipo Auditor 1</p></div>
+    <div><span class="sig"></span><p><b>José Andrés Ureta Granda</b>Equipo Auditor 1</p></div>
+  </div>
+  <aside>Cierre: la carta funciona como un contrato de límites. Recordar que es el primer documento del pack legal; las Reglas de Enfrentamiento detallan la operación y el Acuerdo de Confidencialidad protege lo que encontremos. Abrir preguntas.</aside>
+</section>
+
+</div>
+</main>
+
+<div class="notes" id="notas" hidden>
+  <p class="notes-title">Notas del expositor</p>
+  <p id="notas-texto"></p>
+</div>
+
+<nav class="controls" id="controles" aria-label="Controles de la presentación">
+  <button type="button" id="anterior" aria-label="Diapositiva anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+  <span class="counter" id="contador" aria-live="polite">1 / 10</span>
+  <button type="button" id="siguiente" aria-label="Diapositiva siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+  <span class="sep" aria-hidden="true"></span>
+  <button type="button" id="btn-notas" aria-pressed="false">Notas</button>
+  <button type="button" id="btn-pantalla">Pantalla completa</button>
+  <details class="downloads">
+    <summary>Descargas</summary>
+    <ul>
+      <li><a href="carta/Carta_Autorizacion_Equipo1.pdf" download>Carta (PDF)</a></li>
+      <li><a href="carta/Carta_Autorizacion_Equipo1.docx" download>Carta (Word)</a></li>
+      <li><a href="presentacion/Presentacion_Carta_Autorizacion_Equipo1.pdf" download>Presentación (PDF)</a></li>
+    </ul>
+  </details>
+</nav>
+
+<p class="rotate-hint">Gira el teléfono para ver la presentación más grande.</p>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/presentacion.js"></script>
+</body>
+</html>
